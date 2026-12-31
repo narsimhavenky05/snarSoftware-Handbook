@@ -1,2 +1,36 @@
 # snarSoftware-Handbook
-Software engineering knowledge base: role roadmaps, practical workflows, cheatsheets, architecture, system design, databases, and projects.
+
+Software engineering knowledge base. The learning portal and reference materials are being assembled.
+
+## Role handbooks
+- [Frontend Engineer](docs/roles/frontend.md)
+- [Backend Engineer](docs/roles/backend.md)
+- [Full-stack Engineer](docs/roles/fullstack.md)
+- [Mobile Engineer](docs/roles/mobile.md)
+- [Desktop Application Engineer](docs/roles/desktop.md)
+- [QA Engineer / SDET](docs/roles/qa.md)
+- [DevOps Engineer](docs/roles/devops.md)
+- [Site Reliability Engineer](docs/roles/sre.md)
+- [Platform Engineer](docs/roles/platform.md)
+- [Cloud Engineer / Architect](docs/roles/cloud.md)
+- [Network Engineer](docs/roles/network.md)
+- [Application Security Engineer](docs/roles/security.md)
+- [Security Operations / Cloud Security Engineer](docs/roles/secops.md)
+- [Data Engineer](docs/roles/data-engineer.md)
+- [Data Analyst / BI Developer](docs/roles/data-analyst.md)
+- [Data Scientist](docs/roles/data-scientist.md)
+- [Machine Learning Engineer](docs/roles/ml-engineer.md)
+- [AI / LLM Engineer](docs/roles/ai-engineer.md)
+- [Database Administrator / Database Engineer](docs/roles/dba.md)
+- [Systems / Kernel Engineer](docs/roles/systems.md)
+- [Embedded / Firmware Engineer](docs/roles/embedded.md)
+- [Game Developer / Graphics Engineer](docs/roles/game.md)
+- [Software / Solutions Architect](docs/roles/architect.md)
+- [Technical Lead / Staff Engineer](docs/roles/tech-lead.md)
+- [Engineering Manager](docs/roles/engineering-manager.md)
+- [Product Manager / Business Analyst](docs/roles/product.md)
+- [UX / UI Designer](docs/roles/ux.md)
+- [Technical Writer / Developer Advocate](docs/roles/technical-writer.md)
+- [Integration / ERP Engineer](docs/roles/integration.md)
+- [Developer Tools / Build Engineer](docs/roles/developer-tools.md)
+- [Performance Engineer](docs/roles/performance.md)
